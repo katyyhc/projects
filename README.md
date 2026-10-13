@@ -1,7 +1,7 @@
 # eCommerce User Behavior Analysis
 
 ## Business Goal
-Increase purchase conversion rate and user retention
+Increase purchase conversion rate
 <br>
 
 ## Data Source 
@@ -24,9 +24,11 @@ Due to the large dataset size, a 20% random user sampling strategy was applied w
 - Sessions with more views show higher conversion rate.
 - Cart actions are the strongest predictor of conversion.
 <br>
-
-## Recommendations
 <br>
+<img width="782" height="484" alt="image" src="https://github.com/user-attachments/assets/cf49d923-0bbb-4de8-9d58-a78e148eed10" />
 
-## Analysis Notebooks
+- Electronics leads in overall purchase volume, conversion, and AOV, suggesting strong performance throughout the purchase funnel.
+- Higher AOV does not always translate to higher conversion rates. Conversion opportunities vary by category. Different categories may require different optimization strategies.
+
+
 
